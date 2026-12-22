@@ -1,0 +1,33 @@
+# Local build products and generated resources
+/target/
+/dist/
+/vendor/
+/.cargo/config.toml
+*.exe
+*.dll
+*.pdb
+*.obj
+*.o
+*.map
+*.zip
+
+# Diagnostics and user data
+/Verification-*/
+/DemoTest-*/
+*.rvy
+!/DEMO.rvy
+!/DEMO-0.3.2.rvy
+*.csv
+*.log
+*.tmp
+/HandsOffMyRAM-*.txt
+/PRIVAT*
+/Compare.ps1
+
+# Local configuration
+.env
+.env.*
+/.idea/
+/.vscode/
+Thumbs.db
+Desktop.ini
