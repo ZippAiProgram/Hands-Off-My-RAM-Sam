@@ -1,8 +1,0 @@
-* text=auto eol=lf
-*.ico binary
-*.rvy binary
-*.rs text eol=lf
-*.ps1 text eol=lf
-*.md text eol=lf
-*.txt text eol=lf
-LICENSE text eol=lf
