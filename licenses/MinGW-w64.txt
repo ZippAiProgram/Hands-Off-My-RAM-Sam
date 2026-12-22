@@ -1,0 +1,11 @@
+MinGW-w64 14.0.0 (WinLibs UCRT)
+Copyright (c) 2009 - 2013 by the mingw-w64 project
+https://www.mingw-w64.org/
+
+Project license and exceptions for individual files
+https://github.com/mingw-w64/mingw-w64/blob/master/COPYING
+Zope Public License 2.1
+https://opensource.org/license/zpl-2-1
+
+Components may have individual notices or be in the public domain.
+The application is independent of the MinGW-w64 project.
